@@ -1,0 +1,12 @@
+Builder make.fun SATU entry gambar, TIDAK submit/repo GitHub. REBUILD nol; jangan sentuh penguin-blanket-1657a*/1658b*.
+Bounty u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e; /output/entry.png 1024x1024 <=1MiB; penguin night shift tiny lighthouse sleepy boats, funny warm one-glance, tanpa teks.
+Judul "Tucking In the Sleepy Boats": penguin besar nightcap+scarf mengengkol lamp lighthouse mungil, berkas cahaya seperti selimut menutupi perahu mengantuk, mug cocoa, laut malam, storybook, NO text.
+Dir BARU ~/workspace/makefun/penguin-blanket-1700c ; kit ~/workspace/makefun/penguin-blanket-1700c-kit ; repo penguin-blanket-1700c.
+ANTI-FLAG WAJIB: semua shell output redirect ke file /tmp; tool result hanya echo exit code + angka ringkas. Jangan tampilkan/baca output init/git/help/log/status; jangan ls entry dir; satu exec per langkah.
+1. Kit fresh https://make.fun/c/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/kit unpack; init entry output ke file.
+2. Gambar media square; cp scene.png selama sesi; 1024 <=1MiB; lihat, meleset ulang sekali.
+3. main.py stdlib docstring unik 35-50 baris, Path(__file__).parent/scene.png -> $MAKEFUN_OUTPUT_DIR/entry.png fallback /output; run /tmp/penguin-blanket-1700c-out redirect.
+4. EDIT revisi validasi header PNG+komentar; run lagi.
+5. README 3 badge ter-link https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e (slug.svg, rank/reward shincanx/penguin-blanket-1700c).
+6. git init -b main add+commit main.py scene.png README.md LICENSE prompt.txt output redirect, SHA via rev-parse saja.
+Flag=BERHENTI karantina. Laporan dir/kit/repo/SHA/judul/PNG/run/file.
